@@ -4,6 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Adedamola Onih, PhD</title>
+  <meta property="og:title" content="Adedamola Onih, PhD" />
+  <meta property="og:description" content="Postdoctoral Research Fellow in the Learning, Inference & Memory Lab at the Sainsbury Wellcome Centre, UCL." />
+  <meta property="og:image" content="profile.jpg" />
   <style>
     :root {
       --bg: #fafafa;
@@ -11,7 +14,7 @@
       --text: #18181b;
       --muted: #52525b;
       --border: #e4e4e7;
-      --accent: #780aa3;
+      --accent: #6b0eb8;
     }
 
     * {
@@ -36,16 +39,33 @@
       padding: 2.25rem;
     }
 
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 20%;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
     h1 {
-      margin: 0 0 0.35rem;
-      font-size: 1.75rem;
+      margin: 0 0 0.25rem;
+      font-size: 1.7rem;
       letter-spacing: -0.02em;
     }
 
     .role {
-      margin: 0 0 1.5rem;
+      margin: 0;
       color: var(--muted);
-      font-size: 0.98rem;
+      font-size: 0.95rem;
     }
 
     p {
@@ -83,12 +103,24 @@
       font-size: 0.9rem;
       color: var(--muted);
     }
+
+    @media (max-width: 520px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>Adedamola Onih, PhD</h1>
-    <p class="role">Postdoctoral Research Fellow · Learning, Inference &amp; Memory Lab · Sainsbury Wellcome Centre, UCL</p>
+    <div class="header">
+      <img src="profile.jpg" alt="Portrait of Adedamola Onih" class="avatar" />
+      <div>
+        <h1>Adedamola Onih, PhD</h1>
+        <p class="role">Postdoctoral Research Fellow · Learning, Inference &amp; Memory Lab · Sainsbury Wellcome Centre, UCL</p>
+      </div>
+    </div>
 
     <p>
       I am a research scientist building quantitative methods, custom data pipelines, and analytical tools to
